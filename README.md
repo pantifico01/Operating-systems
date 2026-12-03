@@ -40,7 +40,7 @@ cat out2.txt
 
 
 Лаба 4:
-файлы 
+файлы: cantract.h impl1.c impl2.c program1.c program2.c
 cd /mnt/c/Users/Macherator/Desktop/универ/2_курс/лабы_опер_сист/4_лаба/коды
 gcc -Wall -Wextra -O2 -fPIC -shared -o libimpl1.so impl1.c
 gcc -Wall -Wextra -O2 -fPIC -shared -o libimpl2.so impl2.c
