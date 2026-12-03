@@ -39,3 +39,29 @@ cat out1.txt
 cat out2.txt
 
 
+Лаба 4:
+файлы 
+cd /mnt/c/Users/Macherator/Desktop/универ/2_курс/лабы_опер_сист/4_лаба/коды
+gcc -Wall -Wextra -O2 -fPIC -shared -o libimpl1.so impl1.c
+gcc -Wall -Wextra -O2 -fPIC -shared -o libimpl2.so impl2.c
+gcc -Wall -Wextra -O2 -o program1 program1.c -L. -limpl1 -Wl,-rpath,'$ORIGIN'
+gcc -Wall -Wextra -O2 -o program2 program2.c -ldl
+запуск:
+./program1
+Команды:
+  1 a b  - количество простых на [a, b]
+  2 x    - перевод x в другую систему
+1 1 20
+8
+./program2
+Команды:
+  0      - переключить реализацию
+  1 a b  - количество простых на [a, b]
+  2 x    - перевод x в другую систему
+Текущая реализация: №1
+2 10
+1010
+0
+Переключено на реализацию №2
+2 10
+101
